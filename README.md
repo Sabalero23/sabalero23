@@ -1,8 +1,12 @@
-# 👋 Hola, soy Brach Gabriel Oscar
-
 <div align="center">
   
   ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Full%20Stack%20Developer&fontSize=40&fontColor=ffffff&animation=fadeIn)
+  
+</div>
+
+# 👋 Hola, soy Brach Gabriel Oscar
+
+<div align="center">
   
   **🚀 10 años transformando ideas en código**
   
@@ -52,12 +56,12 @@ const brach = {
 ## 📊 Estadísticas de GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=TU_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF8C00&icon_color=1E90FF&text_color=ffffff" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF8C00&text_color=ffffff" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sabalero23&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF8C00&icon_color=1E90FF&text_color=ffffff" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabalero23&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF8C00&text_color=ffffff" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USERNAME&theme=radical&hide_border=true&background=0D1117&stroke=1E90FF&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sabalero23&theme=radical&hide_border=true&background=0D1117&stroke=1E90FF&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00" />
 </div>
 
 ## 🎨 Proyectos Destacados
@@ -84,7 +88,7 @@ const brach = {
 ## 📈 Contribuciones
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USERNAME&bg_color=0D1117&color=1E90FF&line=FF8C00&point=ffffff&area=true&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sabalero23&bg_color=0D1117&color=1E90FF&line=FF8C00&point=ffffff&area=true&hide_border=true" />
 </div>
 
 ## 🚀 Lo que puedo aportar
